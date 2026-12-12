@@ -1,5 +1,5 @@
 {
-  description = "UT4 Community Launcher (NetcodePlus) 1.9.0 on NixOS";
+  description = "UT4 Community Launcher (NetcodePlus) 1.9.1 on NixOS";
 
   inputs = {
     nixpkgs.url = "github:nixos/nixpkgs/nixos-unstable";
@@ -12,10 +12,10 @@
         pkgs = nixpkgs.legacyPackages.${system};
 
         pname = "ut4-community-launcher";
-        version = "1.9.0";
+        version = "1.9.1";
 
         src = pkgs.fetchurl {
-          url = "https:/" + "/github.com" + "/jmortley/netcodeplus-launcher/releases/download/v1.9.0/UT4-Community-Launcher-x86_64.AppImage";
+          url = "https:/" + "/github.com" + "/jmortley/netcodeplus-launcher/releases/download/v1.9.1/UT4-Community-Launcher-x86_64.AppImage";
           hash = "sha256-xRGdy6t5A2bSDEl4/yFkM8TiUj1uBxo4859hSKgTWu8=";
         };
 
