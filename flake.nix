@@ -16,7 +16,7 @@
 
         src = pkgs.fetchurl {
           url = "https:/" + "/github.com" + "/jmortley/netcodeplus-launcher/releases/download/v1.9.1/UT4-Community-Launcher-x86_64.AppImage";
-          hash = "sha256-xRGdy6t5A2bSDEl4/yFkM8TiUj1uBxo4859hSKgTWu8=";
+          hash = "sha256-GyL4FihDRZuD0lkS92yRPeZJ3HK8vHGqnNsNaTKj72k=";
         };
 
         appimageContents = pkgs.appimageTools.extract {
